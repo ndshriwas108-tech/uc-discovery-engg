@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.git
+.playwright-cli
+.aistudio
+*.test.ts
+*.log

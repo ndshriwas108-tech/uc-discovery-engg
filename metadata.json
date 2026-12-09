@@ -1,0 +1,8 @@
+{
+  "name": "Remix Repeat Signals — Public Feedback Discovery Engine",
+  "description": "Exploratory research workbench for home-service repeat behaviour using public feedback, strict 90-day qualification rules, exact-span validation, human review overrides, and gold-set evaluation. Independent of Urban Company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
